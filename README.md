@@ -7,7 +7,7 @@ Pepsiman (PlayStation, Japan 1999) running **natively on Symbian S60 3rd Edition
 | `Pepsiman_S60v3.sisx` | Nokia E72, E63 and other S60 3rd Edition phones | 320x240 |
 | `Pepsiman_E6_640x480.sisx` | Nokia E6 (Symbian^3) | 320x240 picture, enlarged to the full 640x480 screen by the graphics chip; touch launcher |
 
-**No game data is included**, no translated game code and no ready-made .sisx. You need your own disc: Japanese version, SLPS-01762, as 8 `.bin` tracks of 2352 byte sectors.
+**No game data is included**, no translated game code. You need your own disc: Japanese version, SLPS-01762, as 8 `.bin` tracks of 2352 byte sectors.
 
 ## Features
 - Software renderer in whole-number and ARM assembler code: no graphics chip or float unit needed
